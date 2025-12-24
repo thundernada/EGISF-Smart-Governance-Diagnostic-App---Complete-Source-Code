@@ -47,11 +47,3 @@ def generate_insight(scores, risk_level):
     }
     
     return insights[axis_name][risk_level]
-```
-
----
-
-## File: requirements.txt
-```
-streamlit==1.31.0
-pandas==2.1.4
